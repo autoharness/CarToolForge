@@ -92,7 +92,6 @@ android {
 }
 
 ksp {
-    arg("appfunctions:aggregateAppFunctions", "true")
     arg("appfunctions:generateMetadataFromSchema", "true")
 }
 

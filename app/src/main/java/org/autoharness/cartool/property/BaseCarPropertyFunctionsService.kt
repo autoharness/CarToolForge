@@ -7,7 +7,7 @@
  */
 package org.autoharness.cartool.property
 
-import androidx.appfunctions.AppFunction
+import androidx.appfunctions.AppFunctionDeclaration
 import androidx.appfunctions.AppFunctionService
 import androidx.appfunctions.AppFunctionServiceEntryPoint
 import androidx.appfunctions.AppFunctionStringValueConstraint
@@ -72,7 +72,7 @@ abstract class BaseCarPropertyFunctionsService :
      * - `VEHICLE_INFO`: Static identity and hardware specifications.
      * @return A JSON string representing a list of property profiles for supported vehicle properties.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getPropertyList(
         @AppFunctionStringValueConstraint(
             enumValues = [
@@ -95,7 +95,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the string value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getStringProperty(
         propertyName: String,
         areaId: Int,
@@ -109,7 +109,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new string value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setStringProperty(
         propertyName: String,
         areaId: Int,
@@ -123,7 +123,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the boolean value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getBooleanProperty(
         propertyName: String,
         areaId: Int,
@@ -137,7 +137,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new boolean value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setBooleanProperty(
         propertyName: String,
         areaId: Int,
@@ -151,7 +151,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the integer value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getIntProperty(
         propertyName: String,
         areaId: Int,
@@ -165,7 +165,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new integer value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setIntProperty(
         propertyName: String,
         areaId: Int,
@@ -179,7 +179,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the integer array value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getIntArrayProperty(
         propertyName: String,
         areaId: Int,
@@ -193,7 +193,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new integer array value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setIntArrayProperty(
         propertyName: String,
         areaId: Int,
@@ -207,7 +207,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the long value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getLongProperty(
         propertyName: String,
         areaId: Int,
@@ -221,7 +221,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new long value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setLongProperty(
         propertyName: String,
         areaId: Int,
@@ -235,7 +235,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the long array value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getLongArrayProperty(
         propertyName: String,
         areaId: Int,
@@ -249,7 +249,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new long array value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setLongArrayProperty(
         propertyName: String,
         areaId: Int,
@@ -263,7 +263,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the float value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getFloatProperty(
         propertyName: String,
         areaId: Int,
@@ -277,7 +277,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new float value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setFloatProperty(
         propertyName: String,
         areaId: Int,
@@ -291,7 +291,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param areaId The specific area ID of the property to read.
      * @return A JSON string containing propertyName, areaId, and the float array value.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun getFloatArrayProperty(
         propertyName: String,
         areaId: Int,
@@ -305,7 +305,7 @@ abstract class BaseCarPropertyFunctionsService :
      * @param value The new float array value to set.
      * @return A JSON string containing propertyName, areaId, and the result of the operation.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     override fun setFloatArrayProperty(
         propertyName: String,
         areaId: Int,
