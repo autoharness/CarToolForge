@@ -216,6 +216,7 @@ class CarPropertyRepository(
 
     private fun verifyAreaId(areaType: Int, areaId: Int): Boolean = when (areaType) {
         VehicleAreaType.VEHICLE_AREA_TYPE_GLOBAL -> areaId == 0
+
         in AREA_ID_MASKS.keys -> {
             val mask = AREA_ID_MASKS.getValue(areaType)
             areaId != 0 && (areaId and mask.inv()) == 0
