@@ -1,21 +1,21 @@
 [versions]
-agp = "9.2.1"
+agp = "9.5.3"
 androidGitVersion = "0.4.14"
 coreKtx = "1.18.0"
 androidxAnnotation = "1.1.0"
 junit = "4.13.2"
-mockitoCore = "5.12.0"
+mockitoCore = "5.25.0"
 mockitoKotlin = "5.4.0"
-robolectric = "4.16"
+robolectric = "4.18.1"
 appcompat = "1.6.1"
 material = "1.10.0"
 snakeYaml = "2.4"
 kotlinPoet = "2.2.0"
-kotlinxSerializationJson = "1.8.1"
-kotlinxSerializationPlugin = "2.2.0"
-spotless = "7.1.0"
+kotlinxSerializationJson = "1.9.0"
+kotlinxSerializationPlugin = "2.2.10"
+spotless = "8.12.0"
 appfunctions = "1.0.0"
-ksp = "2.3.6"
+ksp = "2.3.15"
 guavaAndroid = "33.4.8-android"
 
 [libraries]
@@ -39,6 +39,6 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinxSerializationPlugin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
-spotless = { id = "com.diffplug.gradle.spotless", version.ref = "spotless" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 # See https://github.com/gladed/gradle-android-git-version.
 android-git-version = { id = "com.gladed.androidgitversion", version.ref = "androidGitVersion" }
