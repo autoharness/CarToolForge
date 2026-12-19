@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.autoharness.cartool.stuballowlist">
 
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
     <application android:label="CarToolForgeStubAllowlistService">
         <service
             android:name=".CarToolForgeStubAllowlistService"
